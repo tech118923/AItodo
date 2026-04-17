@@ -1,0 +1,9 @@
+/* Minimal global styles for React root */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+}
